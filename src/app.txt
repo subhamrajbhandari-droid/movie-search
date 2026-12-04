@@ -1,0 +1,2 @@
+github: is a cloud based platform where we store, manage and share git repository.
+git: a version control system;
