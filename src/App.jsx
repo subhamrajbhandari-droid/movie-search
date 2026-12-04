@@ -11,7 +11,7 @@ const App = () => {
   async function searchMovie(e) {
     e.preventDefault();
 
-    const apikey = "2482914e";
+    const apiKey = import.meta.env.VITE_MOVIE_API_KEY;
     const url = `https://www.omdbapi.com/?apikey=${apikey}&s=${encodeURIComponent(Search)}`;
 
     try {
